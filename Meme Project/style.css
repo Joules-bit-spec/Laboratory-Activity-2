@@ -1,0 +1,30 @@
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    line-height: .5px;
+}
+
+body {
+    background-color: black;
+}
+
+img {
+    height: 500px;
+    width: 500px;
+    border: 4px solid white;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    color: white;
+    font-size: 60px;
+}
+
+p{
+    font-family: Arial, sans-serif;
+    color: white;
+    font-size: 40px;;
+}
